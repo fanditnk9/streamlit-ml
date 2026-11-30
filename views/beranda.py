@@ -73,7 +73,7 @@ st.divider()
 st.markdown("**Kelompok 5**")
 st.caption(
     "Tugas Machine Learning\n\n"
-    "1. Della Nanda Putri ( 24101141352 )\n"
+    "1. Della Nanda Saputri ( 24101141352 )\n"
     "2. Fandi Tuankotta ( 241011400402 )\n"
     "3. Lukman Nul Hakim ( 241011400398)"
 )
